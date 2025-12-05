@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Guardian News</string>
+
+    <!-- Main screen -->
+    <string name="hint_search_term">Enter search term</string>
+    <string name="btn_search">Search</string>
+
+    <!-- Menu items -->
+    <string name="menu_help">Help</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_favourites">Favourites</string>
+    <string name="nav_help">Help</string>
+
+    <!-- UI messages -->
+    <string name="toast_select_article">Article selected</string>
+    <string name="snackbar_added_favourite">Added to favourites</string>
+    <string name="snackbar_deleted_favourite">Deleted favourite</string>
+
+    <!-- Help text -->
+    <string name="help_title">How to use this screen</string>
+    <string name="help_message">
+        Enter a search term, press search, then tap an article for more details.
+    </string>
+</resources>
